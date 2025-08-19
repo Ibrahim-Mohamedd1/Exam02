@@ -1,4 +1,5 @@
 ﻿using Exam02.Questions;
+using Exam02.Answers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Exam02.Exams
 {
-    internal class Practical_Exam : Base_Exam
+    public class Practical_Exam : Base_Exam
     {
         public Practical_Exam(int time, int no_of_Question) : base(time, no_of_Question)
         {
@@ -15,19 +16,20 @@ namespace Exam02.Exams
 
         public override void showExam()
         {
-            Console.WriteLine("________PRACTICAL EXAM________");
+            Console.WriteLine("=== Practical Exam ===");
 
-            foreach(Question question in Questions)
+            foreach (var q in Questions)
             {
-                question.Display();
-                Console.WriteLine("Your Answer : ");
+                q.Display();
+                Console.Write("Your Answer : ");
                 Console.ReadLine();
             }
 
-            Console.WriteLine("Correct Answers");
-
-            foreach(Question question in Questions)
-                Console.WriteLine($"{question.Body} correct answer {question.CorrectAns.ToString()}");
+            Console.WriteLine("\n Correct Answers ");
+            foreach (var q in Questions)
+            {
+                Console.WriteLine($"{q.Body} → Correct Answer: {q.CorrectAns.Answer_Text}");
+            }
         }
     }
 }

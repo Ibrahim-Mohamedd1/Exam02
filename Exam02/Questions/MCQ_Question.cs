@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Exam02.Questions
 {
-    internal class MCQ_Question : Question
+    public class MCQ_Question : Question
     {
         public MCQ_Question(string header, string body, int mark, List<Answer> options, Answer correct) : base(header, body, mark)
         {
