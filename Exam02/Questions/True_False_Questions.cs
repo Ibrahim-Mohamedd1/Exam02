@@ -7,9 +7,9 @@ using System.Threading.Tasks;
 
 namespace Exam02.Questions
 {
-    internal class T_F_Questions : Question
+    public class True_False_Questions : Question
     {
-        public T_F_Questions(string header, string body, int mark) : base(header, body, mark)
+        public True_False_Questions(string header, string body, int mark) : base(header, body, mark)
         {
             AnswerList.Add(new Answer(1, "True"));
             AnswerList.Add(new Answer(1, "False"));

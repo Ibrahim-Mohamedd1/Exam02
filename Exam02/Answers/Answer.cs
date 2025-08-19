@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Exam02.Answers
 {
-    internal class Answer
+    public class Answer
     {
         public int Answer_ID { get; set; }
         public string Answer_Text { get; set; }
